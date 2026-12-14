@@ -1,5 +1,5 @@
-// Fastest Top-10 Word Frequency Sprint in Node
-// Byte-scan + open-addressing hash table over typed arrays.
+// Fastest Top-10 Word Frequency Sprint in Node (entrypoint main.ts)
+// Byte-scan + open-addressing hash table over typed arrays (stdlib only).
 // No string is created per word occurrence; strings are materialised
 // only for the (at most) 10 words in the final output.
 // Interface: /input/<id>.in -> /output/<id>.out, with stdin/stdout
